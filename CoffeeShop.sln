@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.28803.202
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CoffeeShop", "CoffeeShop\CoffeeShop.csproj", "{0279D5B8-754E-44A7-80A7-E97CAB722DFD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tests", "Tests\Tests.csproj", "{8924FC1B-5052-4EC3-95B7-373CCB776629}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0279D5B8-754E-44A7-80A7-E97CAB722DFD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0279D5B8-754E-44A7-80A7-E97CAB722DFD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0279D5B8-754E-44A7-80A7-E97CAB722DFD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0279D5B8-754E-44A7-80A7-E97CAB722DFD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8924FC1B-5052-4EC3-95B7-373CCB776629}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8924FC1B-5052-4EC3-95B7-373CCB776629}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8924FC1B-5052-4EC3-95B7-373CCB776629}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8924FC1B-5052-4EC3-95B7-373CCB776629}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F281E19E-68DB-4825-8F4C-90397CE22D1C}
+	EndGlobalSection
+EndGlobal

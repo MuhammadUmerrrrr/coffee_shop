@@ -1,0 +1,10 @@
+C:\Users\pc\source\repos\CoffeeShop\CoffeeShop\obj\Debug\netcoreapp2.1\CoffeeShop.csproj.CoreCompileInputs.cache
+C:\Users\pc\source\repos\CoffeeShop\CoffeeShop\obj\Debug\netcoreapp2.1\CoffeeShop.AssemblyInfoInputs.cache
+C:\Users\pc\source\repos\CoffeeShop\CoffeeShop\obj\Debug\netcoreapp2.1\CoffeeShop.AssemblyInfo.cs
+C:\Users\pc\source\repos\CoffeeShop\CoffeeShop\bin\Debug\netcoreapp2.1\CoffeeShop.deps.json
+C:\Users\pc\source\repos\CoffeeShop\CoffeeShop\bin\Debug\netcoreapp2.1\CoffeeShop.runtimeconfig.json
+C:\Users\pc\source\repos\CoffeeShop\CoffeeShop\bin\Debug\netcoreapp2.1\CoffeeShop.runtimeconfig.dev.json
+C:\Users\pc\source\repos\CoffeeShop\CoffeeShop\bin\Debug\netcoreapp2.1\CoffeeShop.dll
+C:\Users\pc\source\repos\CoffeeShop\CoffeeShop\bin\Debug\netcoreapp2.1\CoffeeShop.pdb
+C:\Users\pc\source\repos\CoffeeShop\CoffeeShop\obj\Debug\netcoreapp2.1\CoffeeShop.dll
+C:\Users\pc\source\repos\CoffeeShop\CoffeeShop\obj\Debug\netcoreapp2.1\CoffeeShop.pdb
